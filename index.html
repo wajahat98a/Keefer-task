@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Task four</title>
+
+</head>
+
+<body>
+    <div class="menu-popup" onclick="closeMenu()">
+
+        <aside onclick="event.stopPropagation()">
+
+            <div onclick="closeMenu()">
+                <i class="fa-solid fa-bars" style="font-size: 4cqw;"></i>
+            </div>
+
+            <ul>
+                <li><a href="">home</a></li>
+                <li><a href="">biography</a></li>
+                <li><a href="">blog</a></li>
+                <li><a href="">areas we serve</a></li>
+                <li><a href="">library</a></li>
+                <li><a href="">contact</a></li>
+            </ul>
+
+        </aside>
+
+    </div>
+    <div class="header" onclick="closeMenu()">
+        <div class="logo">
+            <img src="assets/logo.png" alt="" />
+        </div>
+        <div class="contact">
+            <p id="para-one">call our officers now!</p>
+            <div class="line"></div>
+            <h1>540.433.6906</h1>
+            <p id="para-two">get your questions answered fast</p>
+        </div>
+    </div>
+
+    <nav>
+        <div onclick="openMenu()" class="menu">
+            <i class="fa-solid fa-bars" "></i>
+      </div>
+
+      <ul >
+        <li id=" home"><a href="">home</a></li>
+                <li><a href="">biography</a></li>
+                <li><a href="">blog</a></li>
+                <li><a href="">areas we serve</a></li>
+                <li><a href="">library</a></li>
+                <li><a href="">contact</a></li>
+                </ul>
+    </nav>
+
+    <div class="section-one">
+        <div class="section-one-left">
+            <img src="assets/gurantee_banner.gif" alt="" />
+        </div>
+        <div class="section-one-right">
+            <div class="question">
+                <div class="red-question">
+                    <h1>questions?</h1>
+                </div>
+                <div class="blue-question">
+                    <p>
+                        Have a
+                        <span style="
+                  color: rgb(44, 44, 94);
+                  font-weight: 700;
+
+                  font-size: 13cqw;
+                ">Question</span>
+                        <br />
+                        About Your Case?
+                    </p>
+                </div>
+            </div>
+
+            <div class="heading">
+                <p>
+                    Enter your information and get your questions answered <br />
+                    quickly and discreetly or call us at: <b>540.433.6906</b>
+                </p>
+            </div>
+            <div class="form">
+                <div class="input">
+                    <div>
+                        <label for="name">Name:</label>
+                        <input id="name" type="text" />
+                    </div>
+                    <div>
+                        <label for="email">Email:</label>
+                        <input id="email" type="text" />
+                    </div>
+                    <div>
+                        <label for="phone">Phone:</label>
+                        <input id="phone" type="text" />
+                    </div>
+                </div>
+                <div class="pic">
+                    <img src="assets/confidential.png" alt="" />
+                </div>
+            </div>
+            <div class="textarea">
+                <textarea placeholder="Tell us about your case here..."></textarea>
+            </div>
+            <div class="foot">
+                <p><i>100% privacy guaranteed</i></p>
+                <button>
+                    ask us about your case <i class="fa-solid fa-play"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="section-two">
+        <div class="section-two-top">
+            <div class="two-div">
+                <div class="card-one">
+                    <div class="two-heading">
+                        <h1>CHARGED WITH <span style="color: #bb070a">DUI?</span></h1>
+                        <h3>FREE CASE EVALUATION</h3>
+                    </div>
+                    <div class="para-img">
+                        <div class="para">
+                            <p>
+                                Being charged with a DUI <br />
+                                can be scary. Get the help <br />
+                                you deserve.
+                            </p>
+                            <p id="card-one-para-two">
+                                Click here to let us know <br />
+                                how we can help you with <br />
+                                your case.
+                            </p>
+                        </div>
+                        <div class="image">
+                            <img src="assets/paste_board.gif" alt="" />
+                        </div>
+                    </div>
+                    <div class="line-button">
+                        <div>
+                            <hr />
+                        </div>
+
+                        <button>click here <i class="fa-solid fa-play"></i></button>
+                    </div>
+                </div>
+                <div class="card-two">
+                    <div class="card-two-top">
+                        <div class="card-two-top-left">
+                            <h1>LAW <span style="color: #bb070a">BLOG</span></h1>
+                            <p>
+                                Learn more about <br />
+                                Virginia Traffic Laws.
+                            </p>
+                            <div class="line-button-two">
+                                <hr />
+                                <button>click here <i class="fa-solid fa-play"></i></button>
+                            </div>
+                        </div>
+                        <div class="card-two-top-right">
+                            <img src="assets/pic1.gif" alt="" />
+                        </div>
+                    </div>
+                    <div class="card-two-bottom">
+                        <div class="card-two-bottom-left">
+                            <h1>CASE <span style="color: #bb070a">RESULTS</span></h1>
+                            <p>
+                                See how we help our clients. <br />
+                                Read our latest case results.
+                            </p>
+
+                            <div class="line-button-three">
+                                <hr />
+                                <button>click here <i class="fa-solid fa-play"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="card-two-bottom-right">
+                            <img src="assets/order_icon.gif" alt="" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-three">
+                <div class="card-three-top">
+                    <img id="image-one" src="assets/avo_rating_large.gif" alt="" />
+                    <img id="image-two" src="assets/national_college_small.gif" alt="" />
+                </div>
+                <div class="card-three-bottom">
+                    <h1>
+                        CERTIFICATES & <br />
+                        <span style="color: #bb070a"> CREDENTIALS</span>
+                    </h1>
+                    <p>
+                        Keefer Law Firm has protected the <br />
+                        rights of Virginians for over 30 years.
+                    </p>
+
+                    <div class="line-button-four">
+                        <hr />
+                        <button>learn more <i class="fa-solid fa-play"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-two-bottom">
+            <img src="assets/lf_bt_hr_shadow.png" alt="" />
+        </div>
+    </div>
+    <div class="section-three">
+        <div class="clom-one">
+            <h1>PRACTICE <span style="color: #bb070a">AREAS</span></h1>
+            <a class="gray-button" href="">
+                <div class="btn-top">
+                    <p>DUI & DWI</p>
+                </div>
+                <div class="btn-buttom">
+                    <p>
+                        LEARN MORE<i class="fa-solid fa-play" style="color: #6f0000"></i>
+                    </p>
+                </div>
+            </a>
+            <a class="gray-button" href="">
+                <div class="btn-top">
+                    <p>reckless driving</p>
+                </div>
+                <div class="btn-buttom">
+                    <p>
+                        LEARN MORE<i class="fa-solid fa-play gray-btn" style="color: #6f0000"></i>
+                    </p>
+                </div>
+            </a>
+            <a class="gray-button" href="">
+                <div class="btn-top">
+                    <p>speeding tickets</p>
+                </div>
+                <div class="btn-buttom">
+                    <p>
+                        LEARN MORE<i class="fa-solid fa-play gray-btn" style="color: #6f0000"></i>
+                    </p>
+                </div>
+            </a>
+            <a class="gray-button" href="">
+                <div class="btn-top">
+                    <p>traffic violation</p>
+                </div>
+                <div class="btn-buttom">
+                    <p>
+                        LEARN MORE<i class="fa-solid fa-play gray-btn" style="color: #6f0000"></i>
+                    </p>
+                </div>
+            </a>
+            <h1>LEARN <span style="color: #bb070a">MORE</span> ABOUT</h1>
+            <div class="hide">
+                <h1>
+                    MENU <br />
+                    AREA <br />
+                    HERE
+                </h1>
+            </div>
+        </div>
+        <div class="clom-two">
+            <h1>&lt;H1&gt; PAGE TITLE HERE</h1>
+            <p>
+                Asunt in anim uis aute irure dolor in reprehenderit in voluptate velit
+                esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                cupidatat non proident, sunt in anim id est laborum. Allamco laboris
+                nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat
+                cupidatat non proident, sunt in anim id est laborum. Asunt in anim uis
+                aute irure dolor in reprehenderit in voluptate velit esse cillum
+                dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                proident, sunt in anim id est laborum. Allamco laboris nisi ut aliquip
+                ex ea commodo consequat. Aser velit esse cillum dolore eu fugiat nulla
+                pariatur. Excepteur sint occaecat cupidatat non proident, sunt in anim
+                id est laborum.
+            </p>
+        </div>
+        <div class="clom-three">
+            <div class="card-section">
+                <div class="card">
+                    <h1>CLIENT <span style="color: #bb070a">TESTIMONIALS</span></h1>
+                    <p>
+                        Read what others say <br />
+                        about Keefer Law Firm.
+                    </p>
+                    <div class="card-line-button">
+                        <div>
+                            <hr />
+                        </div>
+                        <button>click here <i class="fa-solid fa-play"></i></button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h1>DOWNLOAD <span style="color: #bb070a">FREE </span>REPORTS</h1>
+                    <p>
+                        Discover the truth about <br />
+                        Virginia Law.
+                    </p>
+                    <div class="card-line-button">
+                        <hr />
+                        <button>click here <i class="fa-solid fa-play"></i></button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h1>CONTACT <span style="color: #bb070a">OUR </span>OFFICES</h1>
+                    <p>
+                        Get your questions <br />
+                        answered right now.
+                    </p>
+                    <div class="card-line-button">
+                        <hr />
+                        <button>click here <i class="fa-solid fa-play"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="image-folo">
+                <div class="two-logo-image">
+                    <div class="logo-image">
+                        <img src="assets/avo_rating_large.gif" alt="" />
+                    </div>
+                    <div class="logo-image">
+                        <img id="logo-two" src="assets/national_college_large.gif" alt="" />
+                    </div>
+                </div>
+                <div class="folo">
+                    <h1>follow <span style="color: #bb070a">us</span></h1>
+                    <hr />
+                </div>
+                <div class="icon">
+                    <img src="assets/fb_icon.gif" alt="" />
+                    <img src="assets/google_icon.gif" alt="" />
+                    <img src="assets/twitter_icon.gif" alt="" />
+                    <img src="assets/linked_icon.gif" alt="" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="footer"></div>
+    <script>
+        function openMenu() {
+
+            document.querySelector(".menu-popup").style.display = "block";
+
+            document.body.style.overflow = "hidden";
+
+        }
+
+        function closeMenu() {
+
+            document.querySelector(".menu-popup").style.display = "none";
+
+            document.body.style.overflow = "auto";
+        }
+    </script>
+</body>
+
+</html>
